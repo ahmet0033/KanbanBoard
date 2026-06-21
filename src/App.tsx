@@ -10,7 +10,7 @@ import EditTaskModal from "./Components/EditTaskModal";
 import ProjectModal from "./Components/ProjectModal";
 import ConfirmModal from "./Components/ConfirmModal";
 import EmptyProjects from "./Components/EmptyProjects";
-import type { Column, Project, Task, Priority } from "./types/kanban";
+import type { Project, Task, Priority } from "./types/kanban";
 
 const STORAGE_KEY = "kanban-projects";
 
