@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Space Grotesk", sans-serif;
+
+  --color-*: initial;
+  
+  --color-primary-50: #F4F7FA;
+  --color-primary-100: #E6EDF4;
+  --color-primary-200: #C7D6E3;
+  --color-primary-300: #A1B8CC;
+  --color-primary-400: #7293AE;
+  --color-primary-500: #4F7696;
+  --color-primary-600: #31597A;
+  --color-primary-700: #1E4260;
+  --color-primary-800: #12344F;
+  --color-primary-900: #0A2947;
+
+  --color-secondary-50: #F5F7F9;
+  --color-secondary-100: #E9EEF2;
+  --color-secondary-200: #D1DCE5;
+  --color-secondary-300: #B1C3D2;
+  --color-secondary-400: #89A4B9;
+  --color-secondary-500: #5B7C99;
+  --color-secondary-600: #4C6880;
+  --color-secondary-700: #3D5366;
+  --color-secondary-800: #2E4050;
+  --color-secondary-900: #1E2B36;
+
+  --color-accent-50: #FBF8F5;
+  --color-accent-100: #F4ECE4;
+  --color-accent-200: #E7D3C1;
+  --color-accent-300: #D6B396;
+  --color-accent-400: #C1906D;
+  --color-accent-500: #A8754F;
+  --color-accent-600: #8B5E3C;
+  --color-accent-700: #724D31;
+  --color-accent-800: #5A3D27;
+  --color-accent-900: #432D1C;
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #64748B;
+  --color-text-disabled: #94A3B8;
+  --color-text-inverse: #FFFFFF;
+
+  --color-background: #FBF5EA;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #F1F5F9;
+  --color-surface-elevated: #FFFFFF;
+
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #475569;
+  --color-text-tertiary: #64748B;
+  --color-text-disabled: #94A3B8;
+  --color-text-inverse: #FFFFFF;
+
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: var(--font-heading);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
